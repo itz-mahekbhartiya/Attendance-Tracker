@@ -1,0 +1,23 @@
+[
+    {
+        "FullName": "Mahek Rajesh Bhartiya",
+        "EmpId": "ADMIN101011",
+        "Gender": "Male",
+        "Password": "12345678",
+        "Address": "Pune, India"
+    },
+    {
+        "FullName": "Sumit Shatrughan Shedage",
+        "EmpId": "ADMIN101010",
+        "Gender": "Male",
+        "Password": "12345678",
+        "Address": "Pune, India"
+    },
+    {
+        "FullName": "Aditya Atul Kulkarni",
+        "EmpId": "ADMIN010101",
+        "Gender": "Male",
+        "Password": "12345678",
+        "Address": "Pune, India"
+    }
+]
